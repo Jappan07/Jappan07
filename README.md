@@ -12,7 +12,7 @@ The code is private, so here is the short version.
 
 ### What I'm building in public
 
-- **[tiny-llm-stack](https://github.com/Jappan07/tiny-llm-stack):** learning how language models work by writing one, then serving it fast. Just set up; the README tracks what is done and what is not.
+- **[tiny-llm-stack](https://github.com/Jappan07/tiny-llm-stack):** a small language model and its inference server, built from the basic parts with Claude Code: tokeniser, transformer, KV cache, continuous batching and int8. Batching serves 6.5x the tokens per second of one request at a time on a laptop GPU.
 - **[kata-machine](https://github.com/Jappan07/kata-machine):** data structures, TypeScript utilities and UI components, written by hand.
 
 ### Earlier
